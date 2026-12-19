@@ -12,7 +12,7 @@
 - My main game engines are **[ElectraMod](https://electramod.vercel.app)** and **[Godot](https://godotengine.org)** but also sometimes use *Unity* and *Roblox Studio*.
 - You can contact me via the [acidbytes]( https://www.youtube.com/@acidbytes.h) channel on Youtube or at gmdsagittarius@gmail.com.
 - I'm also experienced at **BF** and **Assembly x86**, which are **VERY** low-level.
-- Fun fact: I have tried over **50+ languages** and **10+ game engines!**
+- Fun fact: I have tried over **100+ languages** and **10+ game engines!**
 
 ## Tools I've mastered/have lots of experience with
 [![Python, C, C++, C#, HTML, CSS, Java, Bash, Vim, Godot, Markdown](https://skillicons.dev/icons?i=python,c,cpp,cs,html,css,java,bash,vim,godot,md&theme=dark)](https://go-skill-icons.netlify.app)
