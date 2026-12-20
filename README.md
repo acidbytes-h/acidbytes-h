@@ -26,10 +26,11 @@
 [![Windows, Linux, Arch, Quarky](https://skillicons.dev/icons?i=windows,linux,arch,arduino&theme=dark)](https://skillicons.dev)
 # Some Github info
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=acidbytes-h&rank_icon=rank&show_icons=true&include_all_commits=true&theme=dark&v=3)](https://github-stats-extended.vercel.app/api?username=acidbytes-h&rank_icon=rank&show_icons=true&include_all_commits=true&theme=dark&v=3)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=acidbytes-h&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api?username=acidbytes-h&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=acidbytes-h&layout=compact&langs_count=921&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=acidbytes-h&layout=compact&langs_count=921&theme=dark)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=acidbytes-h&layout=donut-vertical&langs_count=17&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api/top-langs?username=acidbytes-h&layout=donut-vertical&langs_count=17&theme=catppuccin_mocha)
+# Random Things
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/gist?id=63300707e2dba3611e2cb45f748b3219&theme=catppuccin_mocha&v=2)](https://gist.github.com/acidbytes-h/63300707e2dba3611e2cb45f748b3219)
 <p align="center">
      <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer"/>
 </p>
